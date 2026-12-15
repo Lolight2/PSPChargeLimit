@@ -1,0 +1,8 @@
+FROM ghcr.io/pspdev/pspsdk:latest
+
+ENV PSPDEV=/usr/local/pspdev
+ENV PATH=/usr/local/pspdev/bin:${PATH}
+
+RUN psp-pacman -Sy --noconfirm \
+    && psp-pacman -S --noconfirm psp-cfw-sdk \
+    && psp-pacman -Scc --noconfirm
