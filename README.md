@@ -52,7 +52,11 @@ The same limits apply to AC and supported USB charging. See the [user guide](GUI
 
 <p align="center"><img src="assets/license.png" width="800" alt="License"></p>
 
-Released under the [MIT License](LICENSE).
+[GNU GPLv3](LICENSE) (GPL-3.0-only). You can use, modify and share the software, including commercially. Distributed modified versions must also provide their source under the GPL.
+
+Earlier releases retain the license they shipped with.
+
+Copyright (c) 2026 PSPChargeLimit contributors.
 
 <details>
 <summary align="center"><img src="assets/technical-details.png" width="800" alt="Technical Details"></summary>
